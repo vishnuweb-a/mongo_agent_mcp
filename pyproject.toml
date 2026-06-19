@@ -1,0 +1,23 @@
+[project]
+name = "mongo_agent_mcp"
+version = "0.1.0"
+description = "A mongo mcp that can be used to automate the database query with llm "
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "dotenv>=0.9.9",
+    "fastmcp>=3.4.2",
+    "pymongo>=4.17.0",
+]
+
+[build-system]
+
+requires = ["setuptools>=42","wheel"]
+build-backend = "setuptools.build_meta"
+
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.scripts]
+mongo_mcp = "mongo_mcp.main:main"
